@@ -36,9 +36,6 @@ def db_latest(who, n=5):
 
 def main():
     wx = WeChatGUI()
-    if not wx.desktop_available():
-        print("[错误] 微信窗口不可见，请解锁桌面后重试")
-        sys.exit(1)
 
     # ========== 1. reply_msg：回复最近一条消息 ==========
     who = "文件传输助手"
