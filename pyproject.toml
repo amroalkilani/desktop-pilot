@@ -59,9 +59,9 @@ guia = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/fanyuantaier/wechatauto-replica"
-Repository = "https://github.com/fanyuantaier/wechatauto-replica"
-Issues = "https://github.com/fanyuantaier/wechatauto-replica/issues"  # 上游 wxauto 项目主页（wechatauto 为其复刻版）
+Homepage = "https://github.com/amroalkilani/desktop-pilot"
+Repository = "https://github.com/amroalkilani/desktop-pilot"
+Issues = "https://github.com/amroalkilani/desktop-pilot/issues"  # 上游 wxauto 项目主页（wechatauto 为其复刻版）
 
 [tool.setuptools.packages.find]
 include = ["wechatauto*"]
